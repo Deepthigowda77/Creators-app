@@ -1,0 +1,33 @@
+
+# Dependencies
+node_modules/
+
+# Environment and secret files
+.env
+.env.*
+!.env.example
+
+# Confidential folders
+config/secrets/
+private/
+confidential/
+credentials/
+
+# Secret files
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.json
+credentials.json
+
+# Build files
+dist/
+build/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
